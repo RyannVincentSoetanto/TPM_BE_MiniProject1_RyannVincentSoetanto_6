@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "nama": "Budi santoso",
+    "instagram": "@budi",
+    "hobi": "catur",
+    "tgl": "30/11/2025"
+  },
+  {
+    "id": 2,
+    "nama": "Ryann",
+    "instagram": "Ryann",
+    "hobi": "main game",
+    "tgl": "30/11/2025"
+  },
+  {
+    "id": 3,
+    "nama": "herry",
+    "instagram": "blackgd",
+    "hobi": "modif",
+    "tgl": "30/11/2025"
+  },
+  {
+    "id": 4,
+    "nama": "Ryann",
+    "instagram": "kim",
+    "hobi": "koleksi hw",
+    "tgl": "30/11/2025"
+  },
+  {
+    "id": 5,
+    "nama": "ester",
+    "instagram": "ester",
+    "hobi": "masak",
+    "tgl": "30/11/2025"
+  },
+  {
+    "id": 6,
+    "nama": "dapid",
+    "instagram": "dapidlauda",
+    "hobi": "valo",
+    "tgl": "30/11/2025"
+  }
+]

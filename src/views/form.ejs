@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head><title><%= title %></title></head>
+<body style="font-family: sans-serif; padding: 20px;">
+    <%- include('layout') %>
+    <h2>Isi Biodata Teman</h2>
+    <form action="/api/add-friend" method="POST">
+        <p>
+            <label>Nama Lengkap:</label><br>
+            <input type="text" name="nama" placeholder="Contoh: Budi Santoso" required>
+        </p>
+        <p>
+            <label>Instagram (@):</label><br>
+            <input type="text" name="instagram" placeholder="Contoh: @budiganteng" required>
+        </p>
+        <p>
+            <label>Hobi:</label><br>
+            <input type="text" name="hobi" placeholder="Contoh: Main Game" required>
+        </p>
+        <button type="submit">Simpan</button>
+    </form>
+</body>
+</html>

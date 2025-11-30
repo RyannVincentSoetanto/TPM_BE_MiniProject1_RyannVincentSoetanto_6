@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head><title><%= title %></title></head>
+<body style="font-family: sans-serif; padding: 20px;">
+    <%- include('layout') %>
+    <h2>Daftar Teman Saya</h2>
+    <table border="1" cellpadding="10" style="border-collapse: collapse; width: 100%;">
+        <tr style="background-color: #ddd;">
+            <th>No</th>
+            <th>Nama</th>
+            <th>Instagram</th>
+            <th>Hobi</th>
+        </tr>
+        <% if (data.length > 0) { %>
+            <% data.forEach(t => { %>
+                <tr>
+                    <td><%= t.id %></td>
+                    <td><%= t.nama %></td>
+                    <td><%= t.instagram %></td>
+                    <td><%= t.hobi %></td>
+                </tr>
+            <% }) %>
+        <% } else { %>
+            <tr><td colspan="4">Belum ada teman yang dicatat.</td></tr>
+        <% } %>
+    </table>
+</body>
+</html>
